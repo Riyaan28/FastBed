@@ -48,9 +48,3 @@ FastBed is now a full-stack eCommerce starter with a React frontend, an Express 
 - Orders endpoint for placement and tracking
 - Razorpay webhook verification stub
 
-## Notes
-
-- This repo uses local JSON storage so it runs without MongoDB.
-- The old hospital/EJS files remain in the repo but are no longer used by the new app.
-- The homepage now includes cleaner project highlight cards and a larger catalog seed.
-- If you want a true MongoDB-backed version next, I can swap the JSON store for Mongoose models and add real collection schemas.
