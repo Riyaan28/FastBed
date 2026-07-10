@@ -1,0 +1,4 @@
+@echo off
+cd /d "%~dp0"
+taskkill /F /IM node.exe >nul 2>nul
+npm run dev

@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "_id": "c83261c9-a13e-4d69-b113-f820b7efd8ae",
+      "username": "demo",
+      "email": "demo@fastbed.local",
+      "password": "demo1234",
+      "createdAt": "2026-07-10T17:26:54.929Z"
+    },
+    {
+      "_id": "3f2e59ff-c3b9-48e3-b8d1-7530efa425b1",
+      "name": "Riyaan",
+      "email": "sharmariyaan0@gmail.com",
+      "passwordHash": "$2a$10$GdV0u6YnGGTLRijQGb2UwOU.HwnRr45CcErNgXA4P7jl7PpjF/TEi",
+      "role": "user",
+      "createdAt": "2026-07-10T17:51:53.422Z"
+    }
+  ],
+  "hospitals": [
+    {
+      "_id": "1aee9754-4643-498f-97ee-f9c6a639d72b",
+      "name": "City Care Hospital",
+      "phoneNo": 1800123456,
+      "email": "info@citycare.local",
+      "address": "Central Avenue, Demo City",
+      "beds": 120,
+      "about": "Sample hospital data so the app works without a database.",
+      "username": "demo",
+      "images": [
+        {
+          "_id": "af560951-5f8c-4972-98e3-ebf7dfcc7a9d",
+          "url": "https://via.placeholder.com/900x500?text=FastBed+Demo",
+          "filename": "seed-image"
+        }
+      ],
+      "request": []
+    }
+  ]
+}
